@@ -1,0 +1,1258 @@
+{
+  "appName": {
+    "message": "Streak Keeper"
+  },
+  "appDescription": {
+    "message": "Допомагає не втрачати серії переглядів на Twitch."
+  },
+  "login": {
+    "message": "Увійти через Twitch"
+  },
+  "loginAgain": {
+    "message": "Увійти знову"
+  },
+  "logout": {
+    "message": "Вийти"
+  },
+  "loginIntro": {
+    "message": "Увійди, щоб бачити, хто з твоїх каналів зараз в ефірі. Розширення просить дозвіл лише на список відстежуваних каналів."
+  },
+  "sessionExpired": {
+    "message": "Вхід більше не дійсний. Увійди знову, збережені дані на місці."
+  },
+  "loginFailed": {
+    "message": "Не вдалося увійти. Перевір інтернет і спробуй ще раз."
+  },
+  "notConfigured": {
+    "message": "Не задано Client ID застосунку Twitch. Його треба вказати у файлі src/config/twitch.ts і зібрати розширення знову."
+  },
+  "loading": {
+    "message": "Завантаження…"
+  },
+  "nobodyLive": {
+    "message": "Зараз в ефірі немає каналів, де може бути стрік."
+  },
+  "errorNetwork": {
+    "message": "Немає зв'язку з Twitch. Спробую ще раз автоматично."
+  },
+  "errorRateLimited": {
+    "message": "Twitch просить зачекати. Список оновиться трохи пізніше."
+  },
+  "errorServer": {
+    "message": "Twitch відповів помилкою. Спробую ще раз автоматично."
+  },
+  "refresh": {
+    "message": "Оновити"
+  },
+  "refreshing": {
+    "message": "Оновлюю…"
+  },
+  "refreshHint": {
+    "message": "Перевірити ефіри, нові пропуски, кліпи й записи. Число стріку оновлюється лише на сторінці каналу."
+  },
+  "updatedNow": {
+    "message": "Оновлено щойно"
+  },
+  "updatedAgo": {
+    "message": "Оновлено $TIME$ тому",
+    "placeholders": {
+      "time": {
+        "content": "$1"
+      }
+    }
+  },
+  "durationMinutes": {
+    "message": "$MINUTES$ хв",
+    "placeholders": {
+      "minutes": {
+        "content": "$1"
+      }
+    }
+  },
+  "durationHours": {
+    "message": "$HOURS$ год $MINUTES$ хв",
+    "placeholders": {
+      "hours": {
+        "content": "$1"
+      },
+      "minutes": {
+        "content": "$2"
+      }
+    }
+  },
+  "tabLive": {
+    "message": "В ефірі"
+  },
+  "tabStreaks": {
+    "message": "Усі стріки"
+  },
+  "streakTitle": {
+    "message": "Стрік: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusCounted": {
+    "message": "Зараховано"
+  },
+  "statusWatched": {
+    "message": "Переглянуто"
+  },
+  "statusWatching": {
+    "message": "Дивишся"
+  },
+  "statusUnwatched": {
+    "message": "Не переглянуто"
+  },
+  "statusCountedHint": {
+    "message": "Twitch уже додав цей стрім до стріку"
+  },
+  "statusWatchedHint": {
+    "message": "За нашою оцінкою ти дивився достатньо, але Twitch цього ще не підтвердив"
+  },
+  "ageHours": {
+    "message": "$HOURS$ год",
+    "placeholders": {
+      "hours": {
+        "content": "$1"
+      }
+    }
+  },
+  "ageDays": {
+    "message": "$DAYS$ дн",
+    "placeholders": {
+      "days": {
+        "content": "$1"
+      }
+    }
+  },
+  "readFailed": {
+    "message": "Не вдалося оновити. Останнє число: $TIME$ тому",
+    "placeholders": {
+      "time": {
+        "content": "$1"
+      }
+    }
+  },
+  "trackChannel": {
+    "message": "Відстежувати $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "noStreaks": {
+    "message": "Поки що жодного стріку. Відкрий на Twitch канал, де він у тебе є, або знайди всі одразу."
+  },
+  "streaksHint": {
+    "message": "Канал з'являється тут, коли ти відкриваєш його на Twitch. Або знайди всі одразу:"
+  },
+  "tabSettings": {
+    "message": "Налаштування"
+  },
+  "reminderTitle": {
+    "message": "$CHANNEL$ в ефірі",
+    "placeholders": {
+      "channel": {
+        "content": "$1"
+      }
+    }
+  },
+  "reminderText": {
+    "message": "Стрік $COUNT$ під загрозою: стрім триває $TIME$, а ти його ще не дивишся.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "time": {
+        "content": "$2"
+      }
+    }
+  },
+  "remindersEnabled": {
+    "message": "Нагадувати про стрім, який я не дивлюся"
+  },
+  "defaultDelay": {
+    "message": "Нагадувати після початку стріму через"
+  },
+  "channelDelay": {
+    "message": "Затримка нагадування для $NAME$. Порожнє поле: загальна затримка",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "minutesShort": {
+    "message": "хв"
+  },
+  "sampleTitle": {
+    "message": "Перевірка: $CHANNEL$ в ефірі",
+    "placeholders": {
+      "channel": {
+        "content": "$1"
+      }
+    }
+  },
+  "sampleButton": {
+    "message": "Перевірити сповіщення"
+  },
+  "sampleHint": {
+    "message": "Покаже сповіщення про один із каналів в ефірі. Клік має відкрити цей канал."
+  },
+  "sampleShown": {
+    "message": "Chrome прийняв сповіщення про $CHANNEL$. Якщо його не видно, глянь у центрі сповіщень Windows (Win + N).",
+    "placeholders": {
+      "channel": {
+        "content": "$1"
+      }
+    }
+  },
+  "sampleBlocked": {
+    "message": "Chrome забороняє цьому розширенню сповіщення."
+  },
+  "sampleFailed": {
+    "message": "Сповіщення не вдалося показати: $REASON$",
+    "placeholders": {
+      "reason": {
+        "content": "$1"
+      }
+    }
+  },
+  "noAnswer": {
+    "message": "розширення не відповіло"
+  },
+  "sampleSafeText": {
+    "message": "Стрік $COUNT$, стрім триває $TIME$. Це лише перевірка: цей стрім ти вже дивишся або його зараховано.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "time": {
+        "content": "$2"
+      }
+    }
+  },
+  "flameDone": {
+    "message": "Канал в ефірі, цей стрім уже переглянуто"
+  },
+  "flameRescue": {
+    "message": "Стрім пропущено або не підтверджено, стрік ще можна зберегти"
+  },
+  "flamePending": {
+    "message": "Канал в ефірі, цей стрім ще не зараховано"
+  },
+  "flameWaiting": {
+    "message": "Нічого робити не треба, чекай наступного стріму"
+  },
+  "tabMissed": {
+    "message": "Пропущені"
+  },
+  "nothingMissed": {
+    "message": "Пропущених стрімів немає, усі стріки в безпеці."
+  },
+  "missedHint": {
+    "message": "Пропуск з'являється приблизно через 30 хв після кінця стріму."
+  },
+  "rescue": {
+    "message": "Зберегти стрік"
+  },
+  "openAgain": {
+    "message": "Відкрити ще раз"
+  },
+  "watchClip": {
+    "message": "Дивитися кліп"
+  },
+  "watchVideo": {
+    "message": "Дивитися запис"
+  },
+  "opensClip": {
+    "message": "Відкриється кліп: дивись щонайменше 5 секунд."
+  },
+  "opensVideo": {
+    "message": "Відкриється запис: дивись щонайменше 5 хвилин."
+  },
+  "checkIcon": {
+    "message": "Переконайся, що на кліпі є іконка Watch Streaks."
+  },
+  "lookingForMedia": {
+    "message": "Шукаю кліп або запис…"
+  },
+  "noMedia": {
+    "message": "Немає ні кліпа, ні запису цього стріму. Стрік врятує лише новий стрім, якщо він почнеться вчасно."
+  },
+  "openChannelFirst": {
+    "message": "Невідомо, який саме стрім пропущено. Відкрий канал на Twitch, і тут з'явиться кнопка."
+  },
+  "checkAgain": {
+    "message": "Перевірити ще раз"
+  },
+  "watchToTheEnd": {
+    "message": "Відкрито, але ще не переглянуто достатньо."
+  },
+  "awaiting": {
+    "message": "Очікує підтвердження від Twitch."
+  },
+  "looksSafe": {
+    "message": "Twitch більше не показує загрози. Остаточно це підтвердить наступний стрім."
+  },
+  "rescueExpired": {
+    "message": "Час на порятунок минув. Чи втрачено стрік, покаже число на Twitch."
+  },
+  "rescueUnavailable": {
+    "message": "Стрік 1 не рятується: Twitch зберігає стріки від 2."
+  },
+  "deadlineUnknown": {
+    "message": "час невідомий"
+  },
+  "deadlineEstimated": {
+    "message": "За підрахунком розширення. Точний час з'явиться, коли відкриєш канал."
+  },
+  "liveSaves": {
+    "message": "Канал зараз в ефірі: цей стрім врятує стрік і додасть +1. Відкрити"
+  },
+  "rescueRemindersEnabled": {
+    "message": "Нагадувати, що час на порятунок спливає"
+  },
+  "rescueReminderHours": {
+    "message": "Нагадувати до кінця часу за"
+  },
+  "hoursShort": {
+    "message": "год"
+  },
+  "rescueFirst": {
+    "message": "«Зберегти стрік» спершу відкриває"
+  },
+  "clip": {
+    "message": "кліп"
+  },
+  "video": {
+    "message": "запис"
+  },
+  "missesUnknown": {
+    "message": "Пропуски без Chrome невідомі: відкрий канал."
+  },
+  "timeLeft": {
+    "message": "ще $TIME$",
+    "placeholders": {
+      "time": {
+        "content": "$1"
+      }
+    }
+  },
+  "timeLeftAbout": {
+    "message": "ще ≈ $TIME$",
+    "placeholders": {
+      "time": {
+        "content": "$1"
+      }
+    }
+  },
+  "rescueTitle": {
+    "message": "Стрік на $CHANNEL$ скоро згорить",
+    "placeholders": {
+      "channel": {
+        "content": "$1"
+      }
+    }
+  },
+  "rescueText": {
+    "message": "Стрік $COUNT$ можна врятувати ще $TIME$. Клацни, щоб відкрити кліп або запис.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "time": {
+        "content": "$2"
+      }
+    }
+  },
+  "reminderSavesText": {
+    "message": "Подивись цей стрім: він врятує стрік $COUNT$ і додасть +1. Стрім триває $TIME$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "time": {
+        "content": "$2"
+      }
+    }
+  },
+  "flameSaved": {
+    "message": "Пропуск надолужено, чекай наступного стріму"
+  },
+  "confirmedSafe": {
+    "message": "Twitch підтвердив: стрік збережено. Число не змінилося, воно зросте з наступним стрімом."
+  },
+  "history": {
+    "message": "Історія ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "resultSaved": {
+    "message": "Збережено"
+  },
+  "resultNotCounted": {
+    "message": "Збережено, але наступний стрім не зараховано"
+  },
+  "resultLost": {
+    "message": "Втрачено"
+  },
+  "resultUnavailable": {
+    "message": "Втрачено: стрік 1 не рятується"
+  },
+  "resultUnknown": {
+    "message": "Результат невідомий"
+  },
+  "kindClip": {
+    "message": "кліп"
+  },
+  "kindVideo": {
+    "message": "запис"
+  },
+  "kindLive": {
+    "message": "живий стрім"
+  },
+  "kindNone": {
+    "message": "не рятували"
+  },
+  "missedAt": {
+    "message": "пропуск $TIME$",
+    "placeholders": {
+      "time": {
+        "content": "$1"
+      }
+    }
+  },
+  "missedAtUnknown": {
+    "message": "час пропуску невідомий"
+  },
+  "seconds": {
+    "message": "$COUNT$ с",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "awaitingNext": {
+    "message": "Наступний стрім переглянуто. Онови сторінку каналу, щоб дізнатися результат."
+  },
+  "resultUnreadable": {
+    "message": "Не вдалося прочитати стрік на Twitch, тому результат поки невідомий. Це не означає втрату."
+  },
+  "resultNotifications": {
+    "message": "Повідомляти, чи збережено стрік"
+  },
+  "savedTitle": {
+    "message": "Стрік на $CHANNEL$ збережено",
+    "placeholders": {
+      "channel": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedText": {
+    "message": "Twitch підтвердив. Твій стрік: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "lostTitle": {
+    "message": "Стрік на $CHANNEL$ втрачено",
+    "placeholders": {
+      "channel": {
+        "content": "$1"
+      }
+    }
+  },
+  "lostText": {
+    "message": "Був $BEFORE$, тепер $AFTER$.",
+    "placeholders": {
+      "before": {
+        "content": "$1"
+      },
+      "after": {
+        "content": "$2"
+      }
+    }
+  },
+  "eraseData": {
+    "message": "Видалити всі дані"
+  },
+  "eraseWarning": {
+    "message": "Буде видалено стріки, історію й налаштування, а також виконано вихід. Скасувати це не можна. Стріки на Twitch не зміняться."
+  },
+  "eraseConfirm": {
+    "message": "Видалити"
+  },
+  "cancel": {
+    "message": "Скасувати"
+  },
+  "progress": {
+    "message": "≈ $DONE$ з $NEEDED$ хв",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "needed": {
+        "content": "$2"
+      }
+    }
+  },
+  "progressHint": {
+    "message": "≈ Це приблизно: Twitch не каже, скільки треба дивитися. $COUNT$ хв — наша оцінка. Точно лише «Зараховано».",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "snooze": {
+    "message": "Нагадати через $COUNT$ хв",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "groupRescue": {
+    "message": "Ще можна врятувати"
+  },
+  "groupPending": {
+    "message": "В ефірі, ще не зараховано"
+  },
+  "groupDone": {
+    "message": "В ефірі, переглянуто"
+  },
+  "groupSaved": {
+    "message": "Пропуск надолужено"
+  },
+  "groupWaiting": {
+    "message": "Чекають наступного стріму"
+  },
+  "groupOff": {
+    "message": "Ігноровані канали"
+  },
+  "sortLabel": {
+    "message": "Що показувати спершу"
+  },
+  "sortUrgent": {
+    "message": "Термінові"
+  },
+  "sortValue": {
+    "message": "Найбільші"
+  },
+  "sortName": {
+    "message": "За назвою"
+  },
+  "settingsReminders": {
+    "message": "Нагадування"
+  },
+  "settingsRescue": {
+    "message": "Порятунок стріку"
+  },
+  "settingsData": {
+    "message": "Дані"
+  },
+  "minReminderStreak": {
+    "message": "Нагадувати про стріки від"
+  },
+  "followedOnly": {
+    "message": "Сповіщати лише про канали, які я відстежую на Twitch"
+  },
+  "quietEnabled": {
+    "message": "Тихі години"
+  },
+  "quietRange": {
+    "message": "Не турбувати"
+  },
+  "quietFrom": {
+    "message": "Початок тихих годин"
+  },
+  "quietTo": {
+    "message": "Кінець тихих годин"
+  },
+  "quietExceptRescue": {
+    "message": "Якщо стрік згорить, а до тихих годин попередити не вдалося, попереджати під час них"
+  },
+  "exportData": {
+    "message": "Експортувати"
+  },
+  "importData": {
+    "message": "Імпортувати"
+  },
+  "chooseFile": {
+    "message": "Вибрати файл"
+  },
+  "backupHint": {
+    "message": "Файл містить стріки, історію й налаштування, без входу в Twitch. Імпорт доповнює наявні дані."
+  },
+  "imported": {
+    "message": "Готово. Каналів: $CHANNELS$, записів історії: $RECORDS$. Пропущені стріми з'являться, коли відкриєш канал на Twitch.",
+    "placeholders": {
+      "channels": {
+        "content": "$1"
+      },
+      "records": {
+        "content": "$2"
+      }
+    }
+  },
+  "importInvalid": {
+    "message": "Це не файл Streak Keeper або його пошкоджено. Нічого не змінено."
+  },
+  "importOtherAccount": {
+    "message": "Цей файл з іншого акаунта Twitch. Нічого не змінено."
+  },
+  "importUnknownAccount": {
+    "message": "Цей файл зберегла старіша версія, і в ньому не записано, з якого він акаунта Twitch. Імпортуй його, лише якщо це твій файл. Поки нічого не змінено."
+  },
+  "importOwn": {
+    "message": "Це мій файл, імпортувати"
+  },
+  "importTitle": {
+    "message": "Імпорт даних"
+  },
+  "importIntro": {
+    "message": "Вибери файл, який зберегло розширення. Його назва починається зі streak-keeper, зазвичай він у завантаженнях Chrome."
+  },
+  "importLogin": {
+    "message": "Спершу увійди в Twitch: розширення приймає лише файл твого акаунта."
+  },
+  "importClose": {
+    "message": "Цю вкладку можна закрити."
+  },
+  "importFailed": {
+    "message": "Розширення не відповіло. Перезавантаж цю сторінку й спробуй ще раз."
+  },
+  "liveRescue": {
+    "message": "Врятує стрік, дивись першим"
+  },
+  "livePending": {
+    "message": "Ще не зараховано"
+  },
+  "liveDone": {
+    "message": "Уже переглянуто"
+  },
+  "liveNoStreak": {
+    "message": "Поки без стріку"
+  },
+  "chipNoStreak": {
+    "message": "Без 🔥"
+  },
+  "sortNewest": {
+    "message": "Найновіші"
+  },
+  "badgeRescue": {
+    "message": "Врятувати або перевірити стріків: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "badgePending": {
+    "message": "В ефірі, ще не зараховано: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "ignored": {
+    "message": "Ігноровані канали: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "ignoredHint": {
+    "message": "Про ці канали розширення не нагадує й не шукає пропусків."
+  },
+  "ignoredStreak": {
+    "message": "стрік $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "restore": {
+    "message": "Повернути"
+  },
+  "restoreChannel": {
+    "message": "Знову відстежувати $CHANNEL$",
+    "placeholders": {
+      "channel": {
+        "content": "$1"
+      }
+    }
+  },
+  "scan": {
+    "message": "Знайти мої стріки"
+  },
+  "scanCounting": {
+    "message": "Рахую канали…"
+  },
+  "scanFailed": {
+    "message": "Не вдалося отримати список каналів від Twitch. Спробуй ще раз трохи пізніше."
+  },
+  "scanNothing": {
+    "message": "Стріки всіх каналів, які ти відстежуєш, уже відомі."
+  },
+  "scanAbout": {
+    "message": "Розширення саме відкриє чати каналів, які ти відстежуєш, по одному в окремій вкладці. Каналів: $COUNT$. Відео там немає, у чат розширення нічого не пише.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "scanSlow": {
+    "message": "Це займе приблизно $COUNT$ хв. Перевірка навмисно повільна: між каналами є пауза, щоб не засипати Twitch запитами.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "scanRisk": {
+    "message": "Правила Twitch забороняють автоматизацію. Повільний темп не гарантує, що Twitch не вважатиме це підозрілою активністю, тож вирішувати тобі."
+  },
+  "scanStart": {
+    "message": "Почати"
+  },
+  "scanProgress": {
+    "message": "Перевірено каналів: $DONE$ з $TOTAL$",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "scanFound": {
+    "message": "знайдено: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "scanSkipped": {
+    "message": "без відповіді: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "scanLeft": {
+    "message": "ще ≈ $COUNT$ хв",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "scanKeepTab": {
+    "message": "Не закривай вкладку з чатом. Іншими можна користуватися."
+  },
+  "scanStop": {
+    "message": "Зупинити"
+  },
+  "scanContinue": {
+    "message": "Продовжити"
+  },
+  "scanForget": {
+    "message": "Завершити"
+  },
+  "scanStoppedUser": {
+    "message": "Перевірку зупинено."
+  },
+  "scanStoppedClosed": {
+    "message": "Перевірку зупинено, бо вкладку з чатом закрито або в ній відкрили іншу сторінку."
+  },
+  "scanStoppedNoAnswer": {
+    "message": "Twitch кілька разів поспіль не віддав стрік. Глянь на вкладку з чатом: чи ти увійшов на сайті Twitch і чи не просить він щось підтвердити."
+  },
+  "scanDone": {
+    "message": "Готово. Перевірено каналів: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "close": {
+    "message": "Закрити"
+  },
+  "back": {
+    "message": "Назад"
+  },
+  "countedTitle": {
+    "message": "$CHANNEL$: стрім зараховано",
+    "placeholders": {
+      "channel": {
+        "content": "$1"
+      }
+    }
+  },
+  "countedText": {
+    "message": "Твій стрік: $COUNT$. Вкладку можна закривати.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "countedNotifications": {
+    "message": "Повідомляти, коли Twitch зарахував стрім"
+  },
+  "statusUnconfirmed": {
+    "message": "Не підтверджено"
+  },
+  "unconfirmedReload": {
+    "message": "Переглянуто понад 10 хв, а Twitch цього не підтвердив. Онови сторінку каналу. Якщо не допоможе, перевір стрік на самому Twitch."
+  },
+  "unconfirmedNotCounted": {
+    "message": "Twitch поки не зарахував цей стрім. Дивись далі."
+  },
+  "remindersTitle": {
+    "message": "Каналів зі стріком в ефірі: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "remindersText": {
+    "message": "Ще не переглянуто: $LIST$",
+    "placeholders": {
+      "list": {
+        "content": "$1"
+      }
+    }
+  },
+  "remindersSaving": {
+    "message": "Врятують стрік: $LIST$",
+    "placeholders": {
+      "list": {
+        "content": "$1"
+      }
+    }
+  },
+  "rescuesTitle": {
+    "message": "Скоро згорить стріків: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "rescuesText": {
+    "message": "$LIST$. Перший згорить через $TIME$.",
+    "placeholders": {
+      "list": {
+        "content": "$1"
+      },
+      "time": {
+        "content": "$2"
+      }
+    }
+  },
+  "andMore": {
+    "message": "$LIST$ і ще $COUNT$",
+    "placeholders": {
+      "list": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      }
+    }
+  },
+  "scanNoNew": {
+    "message": "Нових каналів немає. Каналів, де минулого разу стріку не було: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "scanAgain": {
+    "message": "Перевірити їх знову"
+  },
+  "scanChecked": {
+    "message": "Ще каналів: $COUNT$. Там минулого разу стріку не було, тому їх буде пропущено.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "scanInclude": {
+    "message": "Перевірити й їх"
+  },
+  "search": {
+    "message": "Знайти стрімера"
+  },
+  "searchNothing": {
+    "message": "Такого каналу в списку немає."
+  },
+  "languageCode": {
+    "message": "uk"
+  },
+  "dateLocale": {
+    "message": "uk"
+  },
+  "channelSettings": {
+    "message": "Налаштування каналу $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "track": {
+    "message": "Відстежувати"
+  },
+  "settingsGeneral": {
+    "message": "Загальне"
+  },
+  "language": {
+    "message": "Мова"
+  },
+  "languageAuto": {
+    "message": "Як у Chrome"
+  },
+  "account": {
+    "message": "Акаунт: $LOGIN$",
+    "placeholders": {
+      "login": {
+        "content": "$1"
+      }
+    }
+  },
+  "streamUnconfirmed": {
+    "message": "Переглянуто достатньо, але Twitch цього не підтвердив. Відкрий канал: розширення прочитає, чи зараховано стрім."
+  },
+  "streamUnconfirmedShort": {
+    "message": "Не підтверджено: відкрий канал, щоб перевірити."
+  },
+  "checkChannel": {
+    "message": "Перевірити на Twitch"
+  },
+  "unconfirmedExpired": {
+    "message": "Twitch так і не підтвердив перегляд, а час на порятунок минув. Чи втрачено стрік, покаже число на Twitch."
+  },
+  "attemptFailed": {
+    "message": "Twitch досі показує загрозу: порятунок не спрацював."
+  },
+  "checkTitle": {
+    "message": "Перевір стрік на $CHANNEL$",
+    "placeholders": {
+      "channel": {
+        "content": "$1"
+      }
+    }
+  },
+  "checkText": {
+    "message": "Twitch не підтвердив, що стрік $COUNT$ у безпеці. Клацни, щоб відкрити канал і перевірити. На порятунок ще $TIME$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "time": {
+        "content": "$2"
+      }
+    }
+  },
+  "checksTitle": {
+    "message": "Перевір стріки: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "checksText": {
+    "message": "Twitch не підтвердив: $LIST$. Перший може згоріти через $TIME$.",
+    "placeholders": {
+      "list": {
+        "content": "$1"
+      },
+      "time": {
+        "content": "$2"
+      }
+    }
+  },
+  "loginAgainTitle": {
+    "message": "Увійди в Twitch знову"
+  },
+  "loginAgainText": {
+    "message": "Вхід закінчився, тому розширення не бачить нових стрімів. Стріки й історія на місці. Клацни, щоб увійти."
+  },
+  "best": {
+    "message": "MAX $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "bestHint": {
+    "message": "Твій найбільший стрік на цьому каналі, який бачило розширення: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "nothingKnown": {
+    "message": "Відомих пропусків немає."
+  },
+  "uncertain": {
+    "message": "Перевірити стріки: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "checkAll": {
+    "message": "Перевірити всі"
+  },
+  "checkListTitle": {
+    "message": "Перевірити стріки"
+  },
+  "checkAbout": {
+    "message": "Розширення саме відкриє чати каналів, стріки яких треба перевірити, по одному в окремій вкладці. Каналів: $COUNT$. Відео там немає, у чат розширення нічого не пише. Якщо стрік зник, він потрапить в історію.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "checkSafe": {
+    "message": "цілі: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "checkLost": {
+    "message": "втрачено: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "checkLostHint": {
+    "message": "Втрачені стріки є в історії на вкладці «Пропущені»."
+  },
+  "check": {
+    "message": "Перевірити"
+  },
+  "checkOnce": {
+    "message": "Це попередження показується лише один раз. Далі кнопка «Перевірити» починає одразу."
+  },
+  "breakText": {
+    "message": "Поки Chrome був закритий, тут були або могли бути стріми: $NAMES$",
+    "placeholders": {
+      "names": {
+        "content": "$1"
+      }
+    }
+  },
+  "breakNotifications": {
+    "message": "Пропонувати перевірку стріків після перерви в роботі Chrome"
+  },
+  "foundAfterBreak": {
+    "message": "Знайдено після перерви, на Twitch ще не перевірено."
+  },
+  "quietStreaks": {
+    "message": "Ймовірно, без стрімів: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "quietStreaksText": {
+    "message": "Поки Chrome був закритий, нових кліпів тут не з'явилося, а назва стріму не змінилася. Отже, стріму, найімовірніше, не було, але точно це невідомо."
+  },
+  "uncertainText": {
+    "message": "Поки Chrome був закритий, тут були або могли бути стріми, зокрема переглянуті з телефона. «Перевірити» прочитає справжні числа. Або відкрий канал, і він зникне зі списку."
+  },
+  "sampleExampleTitle": {
+    "message": "Перевірка: сповіщення працюють"
+  },
+  "sampleExampleText": {
+    "message": "Так виглядатиме нагадування, коли канал зі стріком почне стрім."
+  },
+  "sampleExampleShown": {
+    "message": "Chrome прийняв пробне сповіщення. Якщо його не видно, глянь у центрі сповіщень Windows (Win + N)."
+  },
+  "sampleExampleHint": {
+    "message": "Покаже пробне сповіщення, бо зараз немає каналу зі стріком в ефірі."
+  },
+  "updateTitle": {
+    "message": "Оновлення Streak Keeper"
+  },
+  "updateInstalled": {
+    "message": "Версія $VERSION$",
+    "placeholders": {
+      "version": {
+        "content": "$1"
+      }
+    }
+  },
+  "updateSearch": {
+    "message": "Шукати оновлення"
+  },
+  "updateSearchAgain": {
+    "message": "Шукати ще раз"
+  },
+  "updateSearching": {
+    "message": "Шукаю…"
+  },
+  "updateCurrent": {
+    "message": "У тебе найновіша версія."
+  },
+  "updateOffline": {
+    "message": "Не вдалося дізнатися про оновлення. Перевір інтернет і спробуй ще раз."
+  },
+  "updateInvalid": {
+    "message": "Оновлення не пройшло перевірку, тому нічого не змінено. Якщо воно щойно вийшло, спробуй за 10 хвилин."
+  },
+  "updateOldChrome": {
+    "message": "Нова версія потребує новішого Chrome. Онови браузер і спробуй ще раз. Нічого не змінено."
+  },
+  "updateAvailable": {
+    "message": "Є нова версія $VERSION$",
+    "placeholders": {
+      "version": {
+        "content": "$1"
+      }
+    }
+  },
+  "updateFolderHelp": {
+    "message": "Перший раз покажи папку, з якої Chrome запускає розширення: ту, яку ти вибирав, коли його встановлював. Далі Chrome її пам'ятатиме."
+  },
+  "updateFolderOpen": {
+    "message": "У вікні вибору спершу відкрий саму папку, щоб побачити в ній _locales і chunks, і лише тоді підтвердь вибір. Цілі «Документи» чи «Завантаження» Chrome не прийме."
+  },
+  "updateFolderWhere": {
+    "message": "Де ця папка? Дивись рядок «Завантажено з»"
+  },
+  "updatePick": {
+    "message": "Вибрати папку й оновити"
+  },
+  "updateStart": {
+    "message": "Оновити"
+  },
+  "updateOtherFolder": {
+    "message": "Вибрати іншу папку"
+  },
+  "updateWrongFolder": {
+    "message": "Це не папка розширення. У ній нічого не змінено. Вибери ту, з якої Chrome запускає розширення."
+  },
+  "updateNoPermission": {
+    "message": "Без дозволу на зміну файлів оновити не вийде. Спробуй ще раз і дозволь."
+  },
+  "updateDownloadFailed": {
+    "message": "Не вдалося завантажити оновлення. Нічого не змінено. Перевір інтернет і спробуй ще раз."
+  },
+  "updateNotWritten": {
+    "message": "Chrome не дав записати файли в папку. Розширення не змінено."
+  },
+  "updateDownloading": {
+    "message": "Завантажую й перевіряю файли…"
+  },
+  "updateWriting": {
+    "message": "Записую файли. Не закривай цю сторінку…"
+  },
+  "updateInterrupted": {
+    "message": "Запис обірвався, оновлено лише частину файлів. Не закривай Chrome і натисни «Повторити»."
+  },
+  "updateFilesLost": {
+    "message": "Щойно записані файли зникли: $FILES$. Можливо, їх прибрав антивірус. Не перезапускай і не видаляй розширення, натисни «Повторити».",
+    "placeholders": {
+      "files": {
+        "content": "$1"
+      }
+    }
+  },
+  "updateRetry": {
+    "message": "Повторити"
+  },
+  "updateManual": {
+    "message": "Якщо не допомагає, заміни вміст папки новим архівом. Стріки й налаштування лишаться."
+  },
+  "updateWritten": {
+    "message": "Версію $VERSION$ записано. Лишилося перезапустити розширення.",
+    "placeholders": {
+      "version": {
+        "content": "$1"
+      }
+    }
+  },
+  "updateWatching": {
+    "message": "Зараз грає стрім. Краще перезапустити після нього, щоб не перервати відлік перегляду."
+  },
+  "updateRestart": {
+    "message": "Перезапустити розширення"
+  },
+  "updateDeveloperMode": {
+    "message": "Якщо після цього Chrome вимкне розширення, увімкни «Режим розробника» на сторінці chrome://extensions, а потім саме розширення."
+  },
+  "updateDone": {
+    "message": "Готово, працює нова версія. Стріки й налаштування на місці."
+  },
+  "updateReloadTwitch": {
+    "message": "Перезавантаж відкриті вкладки Twitch."
+  },
+  "updateBackup": {
+    "message": "Стріки й налаштування мають лишитися на місці. Для певності можеш спершу зберегти їх копію."
+  },
+  "updateBackupSave": {
+    "message": "Зберегти копію"
+  },
+  "updateBackupSaved": {
+    "message": "Файл $FILE$ має бути в завантаженнях Chrome. Входу в Twitch у ньому немає. Відновити дані з нього можна в ⚙ -> «Імпортувати».",
+    "placeholders": {
+      "file": {
+        "content": "$1"
+      }
+    }
+  },
+  "updateRestore": {
+    "message": "Якщо чогось бракує й у тебе є копія, віднови дані: ⚙ -> «Імпортувати»."
+  },
+  "updateNotice": {
+    "message": "Є нова версія $VERSION$ · Переглянути",
+    "placeholders": {
+      "version": {
+        "content": "$1"
+      }
+    }
+  },
+  "updateNoticeEnabled": {
+    "message": "Повідомляти про нові версії (перевірка на GitHub раз на добу)"
+  }
+}
