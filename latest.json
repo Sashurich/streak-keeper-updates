@@ -1,51 +1,46 @@
 {
   "app": "streak-keeper",
   "format": 1,
-  "version": "1.12.0",
+  "version": "1.12.1",
   "notes": {
-    "uk": "Розширення саме підкаже, коли вийде нова версія: рядок унизу «В ефірі», вимикається в ⚙.\nПеред наступними оновленнями можна буде зберегти копію стріків і налаштувань.",
-    "en": "The extension tells you when there is a new version: a line at the bottom of \"Live\", you can turn it off in ⚙.\nBefore the next updates, you can save a copy of your streaks and settings."
+    "uk": "Імпорт даних тепер на окремій зручній сторінці.\nНаступні оновлення перевірятимуть, чи всі записані файли на місці, перш ніж перезапускати розширення.",
+    "en": "Importing data now has its own tidy page.\nThe next updates will check that all written files are in place before the extension restarts."
   },
   "files": [
     {
       "path": "_locales/en/messages.json",
-      "size": 30499,
-      "sha256": "fe59fc33954348f56c7c295bae9c21ed23d73631215bba58443dda5b2fa89b00"
+      "size": 31274,
+      "sha256": "797b5cd91894709d3acd61650e327865e9dbed4a03214f5a6bca626480ac4510"
     },
     {
       "path": "_locales/uk/messages.json",
-      "size": 37962,
-      "sha256": "b3b99f86ce377a33ad7306790556f95328611d25cf2052d1cea2cd0b15102ef0"
+      "size": 39032,
+      "sha256": "25da7fa45c92733770bada700fc0f8ff437554c7d54ccf62cb92473f7a0e3309"
     },
     {
-      "path": "assets/download-BcGA-Lhe.css",
-      "size": 7444,
-      "sha256": "eb86222f74a669fe69c8c6cf5d7ef335892a2c2261ab558554892b865d461534"
-    },
-    {
-      "path": "assets/update-hkCOrYOm.css",
-      "size": 150,
-      "sha256": "84e195a5596e2ad31c97dffa6b3670374e82fa6e135f55da650baf6b7d6179d1"
+      "path": "assets/download-DbE2526Q.css",
+      "size": 7691,
+      "sha256": "325acc20b5beb2aadd2d369fc69bd3623b3671f0d5b6f6cee52b1932adb321cf"
     },
     {
       "path": "background.js",
       "size": 30482,
-      "sha256": "a7e7f40a868b3cb33b9eb8ac8dd1b6fb917f865527a51bef1b34d2f96f0c90c6"
+      "sha256": "8a3a822b2e7a8b36ef30d292579dc2f2757826f131dd17befc92b3cfa2749121"
     },
     {
-      "path": "chunks/backup-D-pIXH99.js",
-      "size": 57647,
-      "sha256": "5dfd4edf5a976f61d28ead0c1b7a076bf18cf9703ef5570dd01e46c87a4b091a"
+      "path": "chunks/backup-BRfOHkHh.js",
+      "size": 59204,
+      "sha256": "493f32943e02b11f9c24da138ecaec06354b1d052c74da5f4e6c84c6082a28d8"
     },
     {
-      "path": "chunks/download-_ajjMKe1.js",
-      "size": 6977,
-      "sha256": "1a3942cd305140d094d1e27929988d5a52472ed04de3e40d9da86e617714c3b3"
+      "path": "chunks/download-BJcjPuUs.js",
+      "size": 7484,
+      "sha256": "51e899021f21ed046bdf3a73fab36d5013e6d10c499cf9ed3170be420dfb0e88"
     },
     {
-      "path": "chunks/reminders-Dj3cXZ9s.js",
+      "path": "chunks/reminders-OBmssQ3A.js",
       "size": 12822,
-      "sha256": "8b1967f94d8498ad5344d47932a6758d1a52cff087645e5cedfc2f5ee04a6088"
+      "sha256": "a34fdf16242d5165c463f98a299f7c3b1e98cddb6e50b0b6e6dce87d2a24d3a4"
     },
     {
       "path": "chunks/tabs-BCWxLEku.js",
@@ -75,7 +70,7 @@
     {
       "path": "manifest.json",
       "size": 1553,
-      "sha256": "1dbbe6bf25ca5b76b65874319bac51e84601de361f87750371dab0ddadca26d9"
+      "sha256": "c63d0e40d70037b368f4fc478496bea7c7dcdc678ea2e062bbbc774d72f2a873"
     },
     {
       "path": "page-data.js",
@@ -85,12 +80,12 @@
     {
       "path": "popup.html",
       "size": 301,
-      "sha256": "b8c0c3438f119cd711f36a53b018fd37602cee6437234092ed9e62fa088c42f0"
+      "sha256": "3f95ecf918d4b51044bef6b0629045c69500b179d7e92505833c320c0b0f3223"
     },
     {
       "path": "popup.js",
-      "size": 24035,
-      "sha256": "00a4ac02f0f21aa363191a91cb72db7a27d7c6ad0e8842d13517f29e85d6247a"
+      "size": 24074,
+      "sha256": "b62ddc5269a1fe5f118ccc25059892c93eca8d3c897f2cd0d81283b2d7b1673c"
     },
     {
       "path": "twitch.js",
@@ -99,13 +94,13 @@
     },
     {
       "path": "update.html",
-      "size": 424,
-      "sha256": "1877f6e517d4becb9cb1b2c9c5f489088da785167079f4cc2d9cf7bfbf4e3f7e"
+      "size": 1438,
+      "sha256": "9cc2b7e1e641c15b19f5b7a6c0c3029e86146bc51c2dcb8a69551bbaee3d741b"
     },
     {
       "path": "update.js",
-      "size": 5752,
-      "sha256": "47b0f16173c4dce88cd20c0b4af47eadf0024dd9f6bf3b641df6135e09666081"
+      "size": 6691,
+      "sha256": "5bbf1248520c5e9286466916ce09e9d8567de7ba021a6d8ccc684df390398d6f"
     }
   ]
 }
