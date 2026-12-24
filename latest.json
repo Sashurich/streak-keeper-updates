@@ -1,10 +1,10 @@
 {
   "app": "streak-keeper",
   "format": 1,
-  "version": "1.12.1",
+  "version": "1.12.2",
   "notes": {
-    "uk": "Імпорт даних тепер на окремій зручній сторінці.\nНаступні оновлення перевірятимуть, чи всі записані файли на місці, перш ніж перезапускати розширення.",
-    "en": "Importing data now has its own tidy page.\nThe next updates will check that all written files are in place before the extension restarts."
+    "uk": "Виправлено копію даних у тих, хто користується розширенням із найперших версій: її не вдавалося імпортувати, а новий вхід міг стерти стріки.\nЯкщо імпорт відхиляв твою копію, збережи нову.",
+    "en": "Fixed the copy of the data for those who have used the extension since its first versions: it could not be imported, and a new login could erase the streaks.\nIf the import refused your copy, save a new one."
   },
   "files": [
     {
@@ -24,8 +24,8 @@
     },
     {
       "path": "background.js",
-      "size": 30482,
-      "sha256": "8a3a822b2e7a8b36ef30d292579dc2f2757826f131dd17befc92b3cfa2749121"
+      "size": 30569,
+      "sha256": "69f9a02a280b838dd3311378e3aa134f2cefb79b4a8af99da3a587b2482d67f8"
     },
     {
       "path": "chunks/backup-BRfOHkHh.js",
@@ -70,7 +70,7 @@
     {
       "path": "manifest.json",
       "size": 1553,
-      "sha256": "c63d0e40d70037b368f4fc478496bea7c7dcdc678ea2e062bbbc774d72f2a873"
+      "sha256": "f03fee2d29492e05e914a29a4b26e8741b18567b0e3e900f00cda2010940ade8"
     },
     {
       "path": "page-data.js",
