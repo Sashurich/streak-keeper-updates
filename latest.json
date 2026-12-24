@@ -1,0 +1,111 @@
+{
+  "app": "streak-keeper",
+  "format": 1,
+  "version": "1.10.0",
+  "notes": {
+    "uk": "Розширення тепер оновлюється кнопкою: ⚙ -> «Шукати оновлення».\nУ заголовку сповіщення «Перевір стрік» знову є назва каналу.",
+    "en": "The extension now updates with a button: ⚙ -> \"Look for updates\".\nThe notification \"Check your streak\" names the channel in its title again."
+  },
+  "files": [
+    {
+      "path": "_locales/en/messages.json",
+      "size": 29424,
+      "sha256": "e25d28ef75f026e0919290ee171ebc226a29ce8abc3cf7439b2b8b987e7ebe6f"
+    },
+    {
+      "path": "_locales/uk/messages.json",
+      "size": 36520,
+      "sha256": "718a32fed94a411311320e41f77bcfce6d7ed57c6c4c86158914ba959ca37949"
+    },
+    {
+      "path": "assets/dom-BcGA-Lhe.css",
+      "size": 7444,
+      "sha256": "eb86222f74a669fe69c8c6cf5d7ef335892a2c2261ab558554892b865d461534"
+    },
+    {
+      "path": "assets/update-BW1f_ISF.css",
+      "size": 136,
+      "sha256": "3c65d41986fa283eda9ad8bf007116bfcd222cc5741196c90b9c867a7c91835c"
+    },
+    {
+      "path": "background.js",
+      "size": 30486,
+      "sha256": "fa63d24f912294bcfc1b7346c8124c71964777a3bcb92bd18b2c31f8d85ed9d1"
+    },
+    {
+      "path": "chunks/dom-Bx-T4qx7.js",
+      "size": 2583,
+      "sha256": "e781c21ca3718ed074130651923eb049f5ec7a7e07ddeb08e8a7f4a23d1ca3a5"
+    },
+    {
+      "path": "chunks/reminders-CksaXHqV.js",
+      "size": 16829,
+      "sha256": "d2ea8d82b272b0489016e5810302be807fa5bc896ffdfa70051f4b08b90fde69"
+    },
+    {
+      "path": "chunks/storage-DT8j2A1Q.js",
+      "size": 51497,
+      "sha256": "7250e284c774094be9cf9b89734542d162da4856747951e23828a2e4c76f4544"
+    },
+    {
+      "path": "chunks/tabs-BCWxLEku.js",
+      "size": 1480,
+      "sha256": "169e7501dfefec0f9c4b8afc8ac3f03e381158e0794de6051d276136c047dece"
+    },
+    {
+      "path": "icons/128.png",
+      "size": 1917,
+      "sha256": "a4472970289cd6b543b3f6f6854c91faaecb57fcd475b796ae37ac77d362b668"
+    },
+    {
+      "path": "icons/16.png",
+      "size": 281,
+      "sha256": "f28e9a8003dc62745028d5e422a7e376c7ce69b46be8ca52df0b8a3b6d8eb4f3"
+    },
+    {
+      "path": "icons/32.png",
+      "size": 496,
+      "sha256": "5218d8b04ce7d7657baf50b2764483c7e9f3100f953587d07bab90fec9d95e95"
+    },
+    {
+      "path": "icons/48.png",
+      "size": 701,
+      "sha256": "6b1b26c7d79b6f28a9e87fe24797b0e62afaace88b2c6f4adb67c850675b2d6b"
+    },
+    {
+      "path": "manifest.json",
+      "size": 1553,
+      "sha256": "ee1ad49a2e15aeacd5da4a243bfef55ad9ca205e64d97eef1b21d9d0a0cf2771"
+    },
+    {
+      "path": "page-data.js",
+      "size": 2283,
+      "sha256": "5a9ee503c7e33d7609872c5fecc3be12aac1984b6cdf72c1ac67103c53cc591a"
+    },
+    {
+      "path": "popup.html",
+      "size": 296,
+      "sha256": "3a72049d95730da9b29c6c1ced539eff75a2eeae282512baa801dc0606ea4f54"
+    },
+    {
+      "path": "popup.js",
+      "size": 24172,
+      "sha256": "4ec0dd7458c7ffda4015927b81e63955a975fd9dd9e0a9432bf33ea90d176ddd"
+    },
+    {
+      "path": "twitch.js",
+      "size": 3223,
+      "sha256": "bb2cb7702e95787b487b781efb945cc89829c877a2cc5cdcfc85327479e47ab5"
+    },
+    {
+      "path": "update.html",
+      "size": 419,
+      "sha256": "04e4f411e4078c70d5b14fc47f9384aaac123843ad0e711f152975bf5b95e5d2"
+    },
+    {
+      "path": "update.js",
+      "size": 8691,
+      "sha256": "6d68908c032ba4653491244873b9fa80f5d40861f823fc24f7d5176ef9ab92b2"
+    }
+  ]
+}
