@@ -1,21 +1,21 @@
 {
   "app": "streak-keeper",
   "format": 1,
-  "version": "1.12.3",
+  "version": "1.12.5",
   "notes": {
-    "uk": "Імпорт приймає копії даних, збережені будь-якою старішою версією.\nВиправлено втрату стріків після нового входу в тих, хто користується розширенням із найперших версій.",
-    "en": "The import accepts copies of the data saved by any older version.\nFixed the loss of streaks after a new login for those who have used the extension since its first versions."
+    "uk": "Оновлення більше не має блокувати захист Windows: файл, який він помилково вважав загрозою, тепер має іншу назву.\nЯкщо файл не вдалося записати, сторінка оновлення називає його.",
+    "en": "Windows Security should no longer block the update: the file that it took for a threat by mistake now has another name.\nIf a file cannot be written, the update page names it."
   },
   "files": [
     {
       "path": "_locales/en/messages.json",
-      "size": 31536,
-      "sha256": "1d530ff14ab6c12391dd6ec0a3ec00ba00312109089538f64bb6a10831a2bcaf"
+      "size": 31542,
+      "sha256": "525ee103d059a49e6c2f88d850f29082cf37c137f3ed5f9e59898f3b98d828d8"
     },
     {
       "path": "_locales/uk/messages.json",
-      "size": 39424,
-      "sha256": "5f75de5d93878539e5cb88abc289599625fc4fe42d48581644e46c4b70f976f8"
+      "size": 39471,
+      "sha256": "575b9dd3bc0a80c09458c098ed91c0eb76fe18acbf5168c41dee0e7422ae2ce8"
     },
     {
       "path": "assets/download-DbE2526Q.css",
@@ -25,22 +25,22 @@
     {
       "path": "background.js",
       "size": 30651,
-      "sha256": "c8ddc1043ad2080a874d3c66e4ec2f3bb64f25ef5c4bbbef5856f8ab63aa15c7"
+      "sha256": "1ea700a9b70fabdc2530014730f19d1aa758c7f8e311443c1e24b263eacc4059"
     },
     {
-      "path": "chunks/backup-DIX_gZ36.js",
-      "size": 59813,
-      "sha256": "e59e81a19c945f46e78b6a83e670378a64606e1cc6a2d13bdcd1fa21f052cc22"
+      "path": "chunks/backup-BcEwAjNf.js",
+      "size": 59866,
+      "sha256": "4c4a87c5b876f67b4a03e8315ea65225e71ab4771497a1a91cab860cba3cebce"
     },
     {
-      "path": "chunks/download-DbypVl4c.js",
+      "path": "chunks/download-CqzPQc7f.js",
       "size": 7673,
-      "sha256": "34a4eadab5100f5363ada90b56d779832a4a5f52d3513ab798b3bbff486d7eae"
+      "sha256": "5ec38248c1b66ecf22d0833b73c3988dfdc90734c70607dfe7e6a5cf354e26c3"
     },
     {
-      "path": "chunks/reminders-C4g_P2bB.js",
+      "path": "chunks/reminders-ZLYR6oBO.js",
       "size": 12822,
-      "sha256": "369ebbebb66c117924a57fdc9f8ebe1f72c1b8220164245ecb91e554d7901eb3"
+      "sha256": "336a39bfa562a4f76ac50f8230a86f5bdd94b93bcee54c1c829fef6bf68fd963"
     },
     {
       "path": "chunks/tabs-BCWxLEku.js",
@@ -70,7 +70,12 @@
     {
       "path": "manifest.json",
       "size": 1553,
-      "sha256": "22c0765d06621a884653b4307207634852bd65b75893da7e4d302c7d416aab76"
+      "sha256": "fadf8ab166cac8e73fa3c3645edae8a093a41ff81b5586f84996a1547781bbb1"
+    },
+    {
+      "path": "new-version.js",
+      "size": 6758,
+      "sha256": "0ae3d9385c46795da9fa11037ccaa8e999224fee28767cfecfa16b2a369e6580"
     },
     {
       "path": "page-data.js",
@@ -85,7 +90,7 @@
     {
       "path": "popup.js",
       "size": 24074,
-      "sha256": "c04b2cde8dd7f7b05da468a30a4f51d0a2515fcd9333b186710555506531f812"
+      "sha256": "cde48803c6e3c1f47f5fe14a78adfbba86437bb3b3219a60a6bef879eda236ce"
     },
     {
       "path": "twitch.js",
@@ -94,13 +99,8 @@
     },
     {
       "path": "update.html",
-      "size": 1438,
-      "sha256": "9cc2b7e1e641c15b19f5b7a6c0c3029e86146bc51c2dcb8a69551bbaee3d741b"
-    },
-    {
-      "path": "update.js",
-      "size": 6691,
-      "sha256": "de519f42d19eff38d86f9104346789f2280b46346c1e20a81f55c562f5ad0afd"
+      "size": 1443,
+      "sha256": "1ae1152e2d3fb1777591aa37576e342eca4762726dd0547c3fc6b8bdead5795f"
     }
   ]
 }
