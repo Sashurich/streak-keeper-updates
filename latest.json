@@ -1,21 +1,21 @@
 {
   "app": "streak-keeper",
   "format": 1,
-  "version": "1.14.0",
+  "version": "1.14.1",
   "notes": {
-    "uk": "Канали, які ти не відстежуєш на Twitch, тепер не рахуються на іконці й зібрані внизу «Усіх стріків», з кнопками «Фолов» та «Ігнор». Показувати всі, як раніше: ⚙ -> «Канали й сповіщення». Налаштування згруповано. Нове в розділі «Перегляд»: забирати бонусні бали каналу, типово вимкнено.",
-    "en": "Channels that you do not follow on Twitch are no longer counted on the icon and are at the bottom of “All streaks”, with the buttons “Follow” and “Ignore”. To show them all as before: ⚙ -> “Channels and notifications”. The settings are in groups. New in the section “Watching”: collect bonus channel points, off by default."
+    "uk": "Кнопка «Шукати оновлення» тепер на самому верху ⚙. Якщо в тебе ще не було 1.14.0: канали, які ти не відстежуєш на Twitch, не рахуються на іконці й зібрані внизу «Усіх стріків», з кнопками «Фолов» та «Ігнор». Показувати всі, як раніше: ⚙ -> «Канали й сповіщення». Нове в розділі «Перегляд»: забирати бонусні бали каналу, типово вимкнено.",
+    "en": "\"Look for updates\" is now at the very top of ⚙. If you did not have 1.14.0 yet: channels that you do not follow on Twitch are not counted on the icon and are at the bottom of \"All streaks\", with the buttons \"Follow\" and \"Ignore\". To show all of them as before: ⚙ -> \"Channels and notifications\". New in \"Watching\": claim the channel's bonus points, off by default."
   },
   "files": [
     {
       "path": "_locales/en/messages.json",
-      "size": 33629,
-      "sha256": "eb0644d005ffc239471b5bc610ede00294cba012c5e701a4add8134f4da34f07"
+      "size": 33623,
+      "sha256": "1582d1b262f18d49474d60239b6b55367f1d45e1e632ddbd06f0fefddd3a0428"
     },
     {
       "path": "_locales/uk/messages.json",
-      "size": 42241,
-      "sha256": "8519e9c71e27e1c7ca10e7e955736dafa2a83f05a8338d201e83a6ec60000c3e"
+      "size": 42223,
+      "sha256": "508ce19e693b542290f8c3d1525e2353368fc7a000f347aeb03771d6cd38aa13"
     },
     {
       "path": "assets/download-Cuc7_jwy.css",
@@ -25,22 +25,22 @@
     {
       "path": "background.js",
       "size": 34162,
-      "sha256": "b90f42680eea10a2e5cc68492c3f5d6dd6f6e7d79382c3a0e59c2ef1a22ae52a"
+      "sha256": "45f79d9c3847a035bd32e26135234dd9891da73da2c2adabeb98a3f7e516cb86"
     },
     {
-      "path": "chunks/backup-DvGA5vCm.js",
-      "size": 63870,
-      "sha256": "299d451ebccf5a599a486416e706653f28ea697db79ea32b859bd238e58be503"
+      "path": "chunks/backup-BtxoyJht.js",
+      "size": 63846,
+      "sha256": "96d338a819d308a15e3520b95e11964174b584d294fe2da05ae4dc4da2b0fc4b"
     },
     {
-      "path": "chunks/download-iEXmBOF7.js",
+      "path": "chunks/download-BlzQo6Lw.js",
       "size": 7715,
-      "sha256": "8cc5018ec61a31174696cc87942a5453f3038851761b15ad9b3318a2c3ecc264"
+      "sha256": "fbbb3fcecf04aa88054eb2740f0e83a9ce18bdcf5c3d5a786bcd08612fa973c1"
     },
     {
-      "path": "chunks/reminders-D6hmJEdp.js",
+      "path": "chunks/reminders-Ds72oxJa.js",
       "size": 9130,
-      "sha256": "4138b56f2dbc12a1f87bc6b86b1c6f827d10b2ead0751dff1561edf567635514"
+      "sha256": "1198120fefade1bbb47c22b5fe2a5229aed47ba82e35a9dbd6d933e3cbcf7a0f"
     },
     {
       "path": "chunks/tabs-FeO3aaxg.js",
@@ -70,12 +70,12 @@
     {
       "path": "manifest.json",
       "size": 1553,
-      "sha256": "dbc7b6f61ba879e41b2201dd0e42a0987b0b1c60cff2e0daaf0f30e71c8f308a"
+      "sha256": "9957341df16e3c98d973b36c70d4d683c7676bd57feb6bc23b1f7475aa56d38a"
     },
     {
       "path": "new-version.js",
       "size": 6758,
-      "sha256": "5a7233558a72fed5e27846e043b2e13fad55f27b1882262d471634a54b3a8820"
+      "sha256": "98aba1caa0d10b5449086e1cc8cd192026d89554fd42f5529e8d9380e876165e"
     },
     {
       "path": "page-data.js",
@@ -89,8 +89,8 @@
     },
     {
       "path": "popup.js",
-      "size": 25043,
-      "sha256": "518fd38241f3be5006d3bf71363a450721d601bb27e85a01625c322f9190bd7f"
+      "size": 25002,
+      "sha256": "ab024bf53e233a20183665639f4dd5ca1b52643f9285487744b04b7786ce49be"
     },
     {
       "path": "twitch.js",
