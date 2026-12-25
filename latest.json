@@ -1,51 +1,51 @@
 {
   "app": "streak-keeper",
   "format": 1,
-  "version": "1.13.0",
+  "version": "1.14.0",
   "notes": {
-    "uk": "Нове в ⚙, розділ «Перегляд»: розширення може саме відновити стрім, який зупинився без тебе. Типово вимкнено. Твоїх пауз на плеєрі не чіпає.",
-    "en": "New in ⚙, section “Watching”: the extension can resume a stream that stopped by itself. Off by default. Your pauses on the player stay."
+    "uk": "Канали, які ти не відстежуєш на Twitch, тепер не рахуються на іконці й зібрані внизу «Усіх стріків», з кнопками «Фолов» та «Ігнор». Показувати всі, як раніше: ⚙ -> «Канали й сповіщення». Налаштування згруповано. Нове в розділі «Перегляд»: забирати бонусні бали каналу, типово вимкнено.",
+    "en": "Channels that you do not follow on Twitch are no longer counted on the icon and are at the bottom of “All streaks”, with the buttons “Follow” and “Ignore”. To show them all as before: ⚙ -> “Channels and notifications”. The settings are in groups. New in the section “Watching”: collect bonus channel points, off by default."
   },
   "files": [
     {
       "path": "_locales/en/messages.json",
-      "size": 31939,
-      "sha256": "b6653b96f662d7f7b926bd3a525136c1925c8efa3bd149f18b6863682195894e"
+      "size": 33629,
+      "sha256": "eb0644d005ffc239471b5bc610ede00294cba012c5e701a4add8134f4da34f07"
     },
     {
       "path": "_locales/uk/messages.json",
-      "size": 40055,
-      "sha256": "76ade5351a0644800a4e45f3305bd7abba71b9a5fbdad76eb42894126d61d995"
+      "size": 42241,
+      "sha256": "8519e9c71e27e1c7ca10e7e955736dafa2a83f05a8338d201e83a6ec60000c3e"
     },
     {
-      "path": "assets/download-DbE2526Q.css",
-      "size": 7691,
-      "sha256": "325acc20b5beb2aadd2d369fc69bd3623b3671f0d5b6f6cee52b1932adb321cf"
+      "path": "assets/download-Cuc7_jwy.css",
+      "size": 7811,
+      "sha256": "1b7b2b7b3e0e24def63724affdd9c9ac5e3ea38cf1e0df1bd4d5e39cce191327"
     },
     {
       "path": "background.js",
-      "size": 34070,
-      "sha256": "26ab0c2955471721fa38025d591406b366d89f90d0f93e015d85f6a6276134f7"
+      "size": 34162,
+      "sha256": "b90f42680eea10a2e5cc68492c3f5d6dd6f6e7d79382c3a0e59c2ef1a22ae52a"
     },
     {
-      "path": "chunks/backup-BE456z2R.js",
-      "size": 60763,
-      "sha256": "909fd4e90b356ef554605fe5e53600bdb99afe51d670c148d728ff2e2f6af7e7"
+      "path": "chunks/backup-DvGA5vCm.js",
+      "size": 63870,
+      "sha256": "299d451ebccf5a599a486416e706653f28ea697db79ea32b859bd238e58be503"
     },
     {
-      "path": "chunks/download-BuaeUo1y.js",
-      "size": 7673,
-      "sha256": "88068080d8ff1aa24db7d170ee2e928dfe84e77c40c964eca32dcfda24e364a9"
+      "path": "chunks/download-iEXmBOF7.js",
+      "size": 7715,
+      "sha256": "8cc5018ec61a31174696cc87942a5453f3038851761b15ad9b3318a2c3ecc264"
     },
     {
-      "path": "chunks/reminders-ky08VEs7.js",
-      "size": 9079,
-      "sha256": "8464f43618aefa6d971e8a31f7442c06e924baa03212b86e3f5efb45450e322b"
+      "path": "chunks/reminders-D6hmJEdp.js",
+      "size": 9130,
+      "sha256": "4138b56f2dbc12a1f87bc6b86b1c6f827d10b2ead0751dff1561edf567635514"
     },
     {
-      "path": "chunks/tabs-D3UzXpc1.js",
-      "size": 1668,
-      "sha256": "94efd3f2c1f79c077c6266d82086572442b16ad7ead7d47172708da181367b86"
+      "path": "chunks/tabs-FeO3aaxg.js",
+      "size": 1672,
+      "sha256": "2f619d3919aae458dc0dee77c10319a02cc5e455d2497bb65a2f0b2cdaba0736"
     },
     {
       "path": "icons/128.png",
@@ -70,12 +70,12 @@
     {
       "path": "manifest.json",
       "size": 1553,
-      "sha256": "67b9a1c3678a4f5f8d2d005cd22da10d4bbe6c9ec3ec2d9020aed1fc205ec614"
+      "sha256": "dbc7b6f61ba879e41b2201dd0e42a0987b0b1c60cff2e0daaf0f30e71c8f308a"
     },
     {
       "path": "new-version.js",
       "size": 6758,
-      "sha256": "184e4d03d7b91589999ac3a9899942d14b410fb1a66ff8c0c1d30c3e16916076"
+      "sha256": "5a7233558a72fed5e27846e043b2e13fad55f27b1882262d471634a54b3a8820"
     },
     {
       "path": "page-data.js",
@@ -85,22 +85,22 @@
     {
       "path": "popup.html",
       "size": 301,
-      "sha256": "3f95ecf918d4b51044bef6b0629045c69500b179d7e92505833c320c0b0f3223"
+      "sha256": "7f7658df35595f43f1ae5a886545f2db626352a911b6d627036683076398ebde"
     },
     {
       "path": "popup.js",
-      "size": 24316,
-      "sha256": "d8e84e113983c057fb3d043416a96b7a6a9dd56e6deea3e2f4202b72f36122a6"
+      "size": 25043,
+      "sha256": "518fd38241f3be5006d3bf71363a450721d601bb27e85a01625c322f9190bd7f"
     },
     {
       "path": "twitch.js",
-      "size": 7645,
-      "sha256": "51e4c1a6c6825faf6b50d819a792a945d7a56a2b4405d58c07b10af812f3270c"
+      "size": 8270,
+      "sha256": "41cbd460d43fcc854adbadfce8707b222c9955949591bac435fd83d7b75ae458"
     },
     {
       "path": "update.html",
       "size": 1443,
-      "sha256": "1ae1152e2d3fb1777591aa37576e342eca4762726dd0547c3fc6b8bdead5795f"
+      "sha256": "cfa2cd5953b18257d598e7629548bcd1e9efd92ce1e74126798d524862b9bc88"
     }
   ]
 }
