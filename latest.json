@@ -1,10 +1,10 @@
 {
   "app": "streak-keeper",
   "format": 1,
-  "version": "1.12.5",
+  "version": "1.12.6",
   "notes": {
-    "uk": "Оновлення більше не має блокувати захист Windows: файл, який він помилково вважав загрозою, тепер має іншу назву.\nЯкщо файл не вдалося записати, сторінка оновлення називає його.",
-    "en": "Windows Security should no longer block the update: the file that it took for a threat by mistake now has another name.\nIf a file cannot be written, the update page names it."
+    "uk": "Пробний випуск: перевіряємо оновлення кнопкою. У розширенні все працює так само, як у 1.12.5.",
+    "en": "A trial release to check updates with the button. Everything works the same as in 1.12.5."
   },
   "files": [
     {
@@ -24,23 +24,23 @@
     },
     {
       "path": "background.js",
-      "size": 30651,
-      "sha256": "1ea700a9b70fabdc2530014730f19d1aa758c7f8e311443c1e24b263eacc4059"
+      "size": 33854,
+      "sha256": "beffbe521d2a170b72d3fa1906ae00a8909dc58452c81d89af8ef926743941e9"
     },
     {
-      "path": "chunks/backup-BcEwAjNf.js",
-      "size": 59866,
-      "sha256": "4c4a87c5b876f67b4a03e8315ea65225e71ab4771497a1a91cab860cba3cebce"
+      "path": "chunks/backup-DznzJOwG.js",
+      "size": 59870,
+      "sha256": "41c03cc16eaea7a1433532988088e040566085c12b2955ec4fc5eb3481bae13a"
     },
     {
-      "path": "chunks/download-CqzPQc7f.js",
+      "path": "chunks/download-BT73D3t0.js",
       "size": 7673,
-      "sha256": "5ec38248c1b66ecf22d0833b73c3988dfdc90734c70607dfe7e6a5cf354e26c3"
+      "sha256": "49eaecb1adfe4cedef14dd16f70bc9367d9e37a81b36b2ade33d0004703f098f"
     },
     {
-      "path": "chunks/reminders-ZLYR6oBO.js",
-      "size": 12822,
-      "sha256": "336a39bfa562a4f76ac50f8230a86f5bdd94b93bcee54c1c829fef6bf68fd963"
+      "path": "chunks/reminders-D7Gzgn_x.js",
+      "size": 9079,
+      "sha256": "c331c3f57184b4467d66d9687cee6f4242125c96b50ff50b1afdeb7d583b8ec4"
     },
     {
       "path": "chunks/tabs-BCWxLEku.js",
@@ -70,12 +70,12 @@
     {
       "path": "manifest.json",
       "size": 1553,
-      "sha256": "fadf8ab166cac8e73fa3c3645edae8a093a41ff81b5586f84996a1547781bbb1"
+      "sha256": "a57750d4a9f1f1e8760514fb624bf6fe1d28b1497039eb7615a1f1eb1f4c54d4"
     },
     {
       "path": "new-version.js",
       "size": 6758,
-      "sha256": "0ae3d9385c46795da9fa11037ccaa8e999224fee28767cfecfa16b2a369e6580"
+      "sha256": "bac6aa11c2c2739bf2239d1e4307f2dddba36744445108e86c7a7bbf685e3c44"
     },
     {
       "path": "page-data.js",
@@ -89,8 +89,8 @@
     },
     {
       "path": "popup.js",
-      "size": 24074,
-      "sha256": "cde48803c6e3c1f47f5fe14a78adfbba86437bb3b3219a60a6bef879eda236ce"
+      "size": 24072,
+      "sha256": "48f19536251013af936011d5b9c109a29267f0681724510b80f80a8b33c8028e"
     },
     {
       "path": "twitch.js",
