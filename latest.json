@@ -1,21 +1,21 @@
 {
   "app": "streak-keeper",
   "format": 1,
-  "version": "1.12.6",
+  "version": "1.13.0",
   "notes": {
-    "uk": "Пробний випуск: перевіряємо оновлення кнопкою. У розширенні все працює так само, як у 1.12.5.",
-    "en": "A trial release to check updates with the button. Everything works the same as in 1.12.5."
+    "uk": "Нове в ⚙, розділ «Перегляд»: розширення може саме відновити стрім, який зупинився без тебе. Типово вимкнено. Твоїх пауз на плеєрі не чіпає.",
+    "en": "New in ⚙, section “Watching”: the extension can resume a stream that stopped by itself. Off by default. Your pauses on the player stay."
   },
   "files": [
     {
       "path": "_locales/en/messages.json",
-      "size": 31542,
-      "sha256": "525ee103d059a49e6c2f88d850f29082cf37c137f3ed5f9e59898f3b98d828d8"
+      "size": 31939,
+      "sha256": "b6653b96f662d7f7b926bd3a525136c1925c8efa3bd149f18b6863682195894e"
     },
     {
       "path": "_locales/uk/messages.json",
-      "size": 39471,
-      "sha256": "575b9dd3bc0a80c09458c098ed91c0eb76fe18acbf5168c41dee0e7422ae2ce8"
+      "size": 40055,
+      "sha256": "76ade5351a0644800a4e45f3305bd7abba71b9a5fbdad76eb42894126d61d995"
     },
     {
       "path": "assets/download-DbE2526Q.css",
@@ -24,28 +24,28 @@
     },
     {
       "path": "background.js",
-      "size": 33854,
-      "sha256": "beffbe521d2a170b72d3fa1906ae00a8909dc58452c81d89af8ef926743941e9"
+      "size": 34070,
+      "sha256": "26ab0c2955471721fa38025d591406b366d89f90d0f93e015d85f6a6276134f7"
     },
     {
-      "path": "chunks/backup-DznzJOwG.js",
-      "size": 59870,
-      "sha256": "41c03cc16eaea7a1433532988088e040566085c12b2955ec4fc5eb3481bae13a"
+      "path": "chunks/backup-BE456z2R.js",
+      "size": 60763,
+      "sha256": "909fd4e90b356ef554605fe5e53600bdb99afe51d670c148d728ff2e2f6af7e7"
     },
     {
-      "path": "chunks/download-BT73D3t0.js",
+      "path": "chunks/download-BuaeUo1y.js",
       "size": 7673,
-      "sha256": "49eaecb1adfe4cedef14dd16f70bc9367d9e37a81b36b2ade33d0004703f098f"
+      "sha256": "88068080d8ff1aa24db7d170ee2e928dfe84e77c40c964eca32dcfda24e364a9"
     },
     {
-      "path": "chunks/reminders-D7Gzgn_x.js",
+      "path": "chunks/reminders-ky08VEs7.js",
       "size": 9079,
-      "sha256": "c331c3f57184b4467d66d9687cee6f4242125c96b50ff50b1afdeb7d583b8ec4"
+      "sha256": "8464f43618aefa6d971e8a31f7442c06e924baa03212b86e3f5efb45450e322b"
     },
     {
-      "path": "chunks/tabs-BCWxLEku.js",
-      "size": 1480,
-      "sha256": "169e7501dfefec0f9c4b8afc8ac3f03e381158e0794de6051d276136c047dece"
+      "path": "chunks/tabs-D3UzXpc1.js",
+      "size": 1668,
+      "sha256": "94efd3f2c1f79c077c6266d82086572442b16ad7ead7d47172708da181367b86"
     },
     {
       "path": "icons/128.png",
@@ -70,12 +70,12 @@
     {
       "path": "manifest.json",
       "size": 1553,
-      "sha256": "a57750d4a9f1f1e8760514fb624bf6fe1d28b1497039eb7615a1f1eb1f4c54d4"
+      "sha256": "67b9a1c3678a4f5f8d2d005cd22da10d4bbe6c9ec3ec2d9020aed1fc205ec614"
     },
     {
       "path": "new-version.js",
       "size": 6758,
-      "sha256": "bac6aa11c2c2739bf2239d1e4307f2dddba36744445108e86c7a7bbf685e3c44"
+      "sha256": "184e4d03d7b91589999ac3a9899942d14b410fb1a66ff8c0c1d30c3e16916076"
     },
     {
       "path": "page-data.js",
@@ -89,13 +89,13 @@
     },
     {
       "path": "popup.js",
-      "size": 24072,
-      "sha256": "48f19536251013af936011d5b9c109a29267f0681724510b80f80a8b33c8028e"
+      "size": 24316,
+      "sha256": "d8e84e113983c057fb3d043416a96b7a6a9dd56e6deea3e2f4202b72f36122a6"
     },
     {
       "path": "twitch.js",
-      "size": 3223,
-      "sha256": "bb2cb7702e95787b487b781efb945cc89829c877a2cc5cdcfc85327479e47ab5"
+      "size": 7645,
+      "sha256": "51e4c1a6c6825faf6b50d819a792a945d7a56a2b4405d58c07b10af812f3270c"
     },
     {
       "path": "update.html",
