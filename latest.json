@@ -1,21 +1,21 @@
 {
   "app": "streak-keeper",
   "format": 1,
-  "version": "1.17.0",
+  "version": "1.18.0",
   "notes": {
-    "uk": "Новий вигляд списків: число стріку й вогник тепер праворуч на всіх вкладках, а час на порятунок під назвою каналу, тож довгі назви видно краще. Нове: розширення може показувати біля каналів твої значки модератора, VIP і засновника. Увімкни в ⚙ «Показувати мої значки на каналах», перезавантаж вкладки Twitch, і значок з'явиться, коли відкриєш чат каналу. Засновник без діючої підписки сірий. Типово вимкнено.",
-    "en": "A new look of the lists: the number of a streak and its flame are now on the right in every tab, and the time left to save a streak is under the name of the channel, so long names fit better. New: the extension can show your moderator, VIP and founder badges next to channels. Turn on \"Show my badges on channels\" in ⚙, reload the Twitch tabs, and a badge appears when you open the chat of the channel. A founder without an active subscription is grey. Off by default."
+    "uk": "Нове: стріки у PDF. Відкрий ⚙ -> «Копія й видалення даних» і натисни «Стріки у PDF»: в новій вкладці з'явиться таблиця всіх твоїх стріків із п'єдесталом для трьох найдовших, а за мить і вікно друку. Вибери там «Зберегти як PDF» або надрукуй. Якщо число давно не оновлювалося, біля нього стоїть дата.",
+    "en": "New: streaks as PDF. Open ⚙ -> \"Copy or delete the data\" and press \"Streaks as PDF\": a new tab shows a table of all your streaks, with a podium for the three longest ones, and then the print dialog. Choose \"Save as PDF\" there, or print it. A number that has not been updated for a long time has its date next to it."
   },
   "files": [
     {
       "path": "_locales/en/messages.json",
-      "size": 35634,
-      "sha256": "ec0be3ba042a3a0adb42b2bda7417aedc0ecfd6d919f305804bb7a2758e18a86"
+      "size": 36680,
+      "sha256": "28c0383a8a9c8ec174845b44d51a3a53f95984a7b576280eed55d76fb2789993"
     },
     {
       "path": "_locales/uk/messages.json",
-      "size": 44824,
-      "sha256": "7e1b35717f5970cb32c67758b8b7f5286e5cb2c0d8e2e47de6dcc29f785961e7"
+      "size": 46116,
+      "sha256": "f871fda2bb8f9d636f13a22eeefac31cf06f961ead6018edc76de4a21c430fe7"
     },
     {
       "path": "assets/download-B_rcTNTo.css",
@@ -23,24 +23,49 @@
       "sha256": "532c4f301878eb241edbdbddb5ea04869303d0c7f1eb7ee0097d8e3c7582e29d"
     },
     {
+      "path": "assets/streaks-DzTMbZrn.css",
+      "size": 2820,
+      "sha256": "ddd283b5670f66bcdb721ccfe1dcbe417d88167fc675be680286ea070cb466bb"
+    },
+    {
       "path": "background.js",
-      "size": 34677,
-      "sha256": "32dc8c2c498860c4925d7e079744e77188a26348ed8917419b7e06ab47bbf21c"
+      "size": 34764,
+      "sha256": "0e16cf5f136cdfdcbcbb267f4dd3ab1350d05cfedf790a908001229001bbebf2"
     },
     {
-      "path": "chunks/backup-BTymgdJc.js",
-      "size": 69302,
-      "sha256": "a4c61f86576a72b44ae37ce9546ae464586a98f554935779d5ca3adbc076d0da"
+      "path": "chunks/backup-1rpEOCZB.js",
+      "size": 4551,
+      "sha256": "11361834c9e1e616bcce629eec9caf0105868bd35f7bf6f9554cbfea93074183"
     },
     {
-      "path": "chunks/download-CjXVjWUL.js",
-      "size": 8525,
-      "sha256": "6ba5813b7097123d013a138b27908b68aeadbe5eb002f76fc232e4937f9dfa6e"
+      "path": "chunks/dom-Cq5C6MuH.js",
+      "size": 3435,
+      "sha256": "325b7045b91e139ba77cbf8edd2e7978d4c25e23ac290f2e6d2a69a489f2c85a"
     },
     {
-      "path": "chunks/reminders-DaWrfuYR.js",
-      "size": 9130,
-      "sha256": "d4491ccf1a25b62e4252b866bbbe682ac5e3586f2155d1fdfcd9e17256127781"
+      "path": "chunks/download-DqCE4C__.js",
+      "size": 5393,
+      "sha256": "b900f6d1123accc0b3332c8076f5773081da7e608f9d658020f89c0407204e0d"
+    },
+    {
+      "path": "chunks/flame-DKC12UYf.js",
+      "size": 3550,
+      "sha256": "92cf4958b98d23c664faddc14fabb41bcdf74e34fe62b9561eef3d68eb45ad0c"
+    },
+    {
+      "path": "chunks/reminders-Ax5uvxwJ.js",
+      "size": 5689,
+      "sha256": "1d282875929e91c30caa6cc4439eccc52cea0c7a98225b276408cfc38d778ed1"
+    },
+    {
+      "path": "chunks/streakList-CQyQG6z9.js",
+      "size": 1279,
+      "sha256": "b8d39659146c71af2fe20dfe968e06f6eee82fc167e52be5cd83a84c5087a068"
+    },
+    {
+      "path": "chunks/streaks-CQv5QABs.js",
+      "size": 66727,
+      "sha256": "309674c93d5fd75522780162386eb86745ba4401309d9ff6b6145b5692ea1c37"
     },
     {
       "path": "chunks/tabs-FeO3aaxg.js",
@@ -70,12 +95,12 @@
     {
       "path": "manifest.json",
       "size": 1553,
-      "sha256": "4ee7df166572ff7b5104d5e6442a25b0583de0168a47125f18b6bf2807c73326"
+      "sha256": "dd879d0c9ec3cc3917acd56907d992179ecdce41c4b683d8ce9112e8ebc099eb"
     },
     {
       "path": "new-version.js",
-      "size": 6748,
-      "sha256": "957d9585e7b3d7ff8d3f2f9480a4b1a8ce171ec552d465b7e3db7628a3d33fad"
+      "size": 6797,
+      "sha256": "b16bfbd5c4e6be923fe1b0878cd0921d9e8b6ba2d4ceabe2d4eda8d0b4fb240c"
     },
     {
       "path": "page-data.js",
@@ -89,8 +114,18 @@
     },
     {
       "path": "popup.js",
-      "size": 26260,
-      "sha256": "9562b4ea54720ae0f45eda98b59c5ddfeb43e2b7df3eb15b5360f301edda7633"
+      "size": 25280,
+      "sha256": "2768c51a1fae27548a6fe3577aeec2260fafe52d3bb3dee2a531d3b508348613"
+    },
+    {
+      "path": "streaks.html",
+      "size": 321,
+      "sha256": "9aefe6c9734b9f659b3b25895549f9a87513c92e8fa3bcb4aec5330894f70950"
+    },
+    {
+      "path": "streaks.js",
+      "size": 3104,
+      "sha256": "e79b45f240783ab7bde9917a04ec12d20d0a02ebb9a0ef93a0e20fe586a07aa4"
     },
     {
       "path": "twitch.js",
